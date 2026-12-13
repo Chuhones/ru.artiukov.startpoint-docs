@@ -1,6 +1,15 @@
 {
   "archives": [
     {
+      "contentHash": "083fe1ad316a2a31ba95d8ef1763c2f37facd730128f8774ec24a67a751a899d",
+      "documentId": "privacy_policy_ru",
+      "effectiveDate": "2026-11-07",
+      "path": "archive/privacy/1.0.0/index.html",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "title": "Политика конфиденциальности",
+      "version": "1.0.0"
+    },
+    {
       "contentHash": "dfa1d6970c89745c8696622d0c4c496b7f82bac7858039f19658bd683e8982bd",
       "documentId": "privacy_policy_ru",
       "effectiveDate": "2026-11-03",
@@ -8,6 +17,15 @@
       "status": "PUBLIC_DRAFT_FOR_REVIEW",
       "title": "Политика конфиденциальности",
       "version": "2026-11-03.2"
+    },
+    {
+      "contentHash": "d04096f4d01ccfe6fe98468f98af5bbb80a97f780b7780c313e95e901b3537ba",
+      "documentId": "user_agreement_ru",
+      "effectiveDate": "2026-11-07",
+      "path": "archive/terms/1.0.0/index.html",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "title": "Пользовательское соглашение",
+      "version": "1.0.0"
     },
     {
       "contentHash": "68ca067ea3f798aa7020a2872a35f15271e15ebda01a14230cb80b4b3187c6fe",
@@ -21,34 +39,37 @@
   ],
   "documents": [
     {
-      "contentHash": "d04096f4d01ccfe6fe98468f98af5bbb80a97f780b7780c313e95e901b3537ba",
+      "contentHash": "9ac72c3707b3758a01512dd0de49687244c199e978657e3f03117eee2293da89",
       "documentId": "user_agreement_ru",
-      "effectiveDate": "2026-11-07",
+      "effectiveDate": "2026-12-13",
       "path": "terms/index.html",
       "status": "APPROVED_FOR_PUBLICATION",
       "title": "Пользовательское соглашение",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
-      "contentHash": "083fe1ad316a2a31ba95d8ef1763c2f37facd730128f8774ec24a67a751a899d",
+      "contentHash": "d9c1f4d03f21ec640b37b8e42c04ae5d353f5540800789272af18eb3cb80f43b",
       "documentId": "privacy_policy_ru",
-      "effectiveDate": "2026-11-07",
+      "effectiveDate": "2026-12-13",
       "path": "privacy/index.html",
       "status": "APPROVED_FOR_PUBLICATION",
       "title": "Политика конфиденциальности",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ],
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "ce6d95072b4389be2e913eeed44f360fe8aa4b01e5df7ded07a22f97b70fba3d",
-    "archive/index.html": "4836ce4b63e6f31ad62dde72e9063f19afca95f38f4a804c61daedcc5d9b00ff",
+    "README.md": "f104161378998413cacb38d340f66ab5cf3ca15f77bb7963d5c5234f1a836928",
+    "archive/index.html": "180e4a9be15b684ecabdc4a79b03b7d412567716f07bcbd4cf4b35c959fd7ea8",
+    "archive/privacy/1.0.0/index.html": "06c9cfa7ab1004ea17f64b3796d37727c3f48d9d287ac4d3522c17c5b467989f",
     "archive/privacy/2026-11-03.2/index.html": "f9285908fd884a025036fc6b43745af1105101f3e728e11f8e82a6a8450f06d8",
+    "archive/terms/1.0.0/index.html": "8b3784aeff143b47be053e1a31b49abd40f4dd226524906b18520d09d01dc837",
     "archive/terms/2026-11-03.2/index.html": "2cc38b5c52f61bf9b39e719411dbb660f74622660175ffcbe899b59443fa1539",
+    "assets/favicon.png": "c18532f81188ce4cf2724d94182da74681c1941d1b7f8fd877e5b54402068fd5",
     "assets/site.css": "bc405a447e7f9ad2aa3efb250d6b1c9a8fe4357f7568c6605b12ce28d3569b85",
-    "index.html": "7e5f6831915089074e79ede05550b66aa377ac05d65e319d4042728c4c7a614f",
-    "privacy/index.html": "b631d0c490f643b62260d94abd92a4a0f0b465ba2b6a5513a4a6029077bc2f69",
-    "terms/index.html": "fc4c433cbde16d20800e8284d12ca9a5f9f3af6b4565d1e867a8a51828f80c55"
+    "index.html": "8a8e945f6176bfb2708a339df62107f9b0a6d954787378835b76cd01a5125d35",
+    "privacy/index.html": "982da8e7922a338c68afb3db39acb9053fd64ec97467523b41727f500cffe3ba",
+    "terms/index.html": "bdbb3aaeb75ce59defac3a8675b431f73cbdbc5f1d6e447bf96eb32e32ac865d"
   },
   "publicationStatus": "APPROVED_FOR_PUBLICATION",
   "schemaVersion": 1
